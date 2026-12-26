@@ -6,8 +6,8 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/cristo/",
-    "lastUpdated": "2026-09-25",
-    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). The life of Jesus is dated as the sources date it: the Gospels are cited as the texts that narrate it, the ancient historians and modern scholars for the dates they establish, and where they disagree — the year of the birth, the year and day of the crucifixion — the disagreement is recorded rather than resolved. Miracles and the Resurrection are recorded as what the Gospels narrate and the Church believes; the site neither asserts nor denies them. The relics are recorded object by object: each entry states one authority's act about one named object and cites the document. Expositions, feasts, indulgences, jubilees and papal visits are acts of cult, not rulings on authenticity, and no Church act declaring any of these objects authentic was located. Laboratory results belong to their laboratories; published critiques are recorded as critiques. Years before the common era are written BCE. Dates resting on a single source, or on a source that could not be read in full, are flagged with a ? mark. Corrections against primary sources are welcome.",
+    "lastUpdated": "2026-12-26",
+    "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). The life of Jesus is dated as the sources date it: the Gospels are cited as the texts that narrate it, the ancient historians and modern scholars for the dates they establish, and where they disagree — the year of the birth, the year and day of the crucifixion — the disagreement is recorded rather than resolved. Miracles and the Resurrection are recorded as what the Gospels narrate and the Church believes; the site neither asserts nor denies them. The relics are recorded object by object: each entry states one authority's act about one named object and cites the document. Expositions, feasts, indulgences, jubilees and papal visits are acts of cult, not rulings on authenticity, and no Church act declaring any of these objects authentic was located. Laboratory results belong to their laboratories; published critiques are recorded as critiques. Years before the common era are written BCE. A ? mark flags a date not yet verified against a primary source. A date without the mark may still rest on a single source, which its entry cites. Corrections against primary sources are welcome.",
     "vizChips": [
       {
         "href": "#threads",
@@ -71,11 +71,13 @@
     },
     {
       "label": "Holy Tunic",
-      "value": "Trier Cathedral, Germany (first attested 1196; not visible, its authenticity \"cannot be answered with certainty\", per the cathedral); and the Basilica of Saint-Denys, Argenteuil, France (first attested 1156; radiocarbon-dated to 530–650, per the parish, which last exposed it in April–May 2025).",
+      "value": "Trier Cathedral, Germany (securely attested from 1196, though the diocese also reports a first written mention in the 11th century; not visible, its authenticity \"cannot be answered with certainty\", per the cathedral); and the Basilica of Saint-Denys, Argenteuil, France (first attested 1156; radiocarbon-dated to 530–650, per the parish, which held its last solemn exposition in April–May 2025; venerated at Leo XIV's vigil at the Stade de France on 25 September 2026).",
       "sources": [
         "trier-dom-wallfahrten",
+        "trier-faq",
         "saintetunique-la-tunique",
-        "saintetunique-home"
+        "saintetunique-home",
+        "vaticannews-vigil-2026"
       ]
     },
     {
@@ -115,7 +117,7 @@
     },
     {
       "label": "Crown of Thorns",
-      "value": "Notre-Dame de Paris, since its return on 13 December 2024; shown every Friday and venerated on the first Friday of the month. In Paris since 1239.",
+      "value": "Notre-Dame de Paris, since its return on 13 December 2024; regularly presented for veneration, in particular on the Fridays of Lent, per the Diocese of Paris. In Paris since 1239.",
       "sources": [
         "dioceseparis-couronne"
       ]
@@ -148,9 +150,10 @@
     },
     {
       "label": "Holy Chalice",
-      "value": "Valencia Cathedral, Spain: an agate cup the cathedral dates to the 1st century BC, with medieval mounts, venerated by tradition as the cup of the Last Supper. Since 2015 the Apostolic Penitentiary has made it a perpetual jubilee site — an act of cult. Genoa's Sacro Catino, once called the Grail, was shown in 1806 to be glass.",
+      "value": "Valencia Cathedral, Spain: an agate cup the cathedral dates to the 1st century BC on one page and the 2nd–1st on another, with medieval mounts, venerated by tradition as the cup of the Last Supper. Since 2015 the Apostolic Penitentiary has made it a perpetual jubilee site — an act of cult. Genoa's Sacro Catino, once called the Grail, was shown in 1806 to be glass.",
       "sources": [
         "valencia-caliz",
+        "valencia-caliz-about",
         "valencia-jubileo",
         "artbonus-sacro-catino"
       ]
@@ -764,8 +767,8 @@
       "date": "1196-05-01",
       "dateVerified": true,
       "place": "Trier, Germany",
-      "title": "The Holy Tunic of Trier is first attested",
-      "text": "Archbishop Johann I encloses the tunic in the new high altar of Trier Cathedral, per the Gesta Treverorum as the diocese reports it. The diocese itself describes the story of Helena sending the tunic to Trier as a legend: \"a historical event was invented to explain a state of affairs\".",
+      "title": "The Holy Tunic of Trier is first securely attested",
+      "text": "Archbishop Johann I encloses the tunic in the new high altar of Trier Cathedral, per the Gesta Treverorum as the diocese reports it; the diocese also mentions, without naming the text, a first written mention in the 11th century. The diocese itself describes the story of Helena sending the tunic to Trier as a legend: \"a historical event was invented to explain a state of affairs\".",
       "sources": [
         "trier-faq",
         "trier-geschichte"
@@ -954,6 +957,22 @@
       "threads": [
         "relics"
       ],
+      "year": 1576,
+      "dateVerified": true,
+      "place": "Monza, Italy",
+      "title": "Borromeo establishes the cult of the Holy Nail at Monza",
+      "text": "Archbishop Carlo Borromeo establishes the cult of the Sacred Nail \"to make official the recognition of the diadem as a relic\", per the Monza cathedral museum — an act of cult about the Iron Crown's inner band. The same museum reports recent studies dating the crown to between the 4th–5th and the 9th centuries.",
+      "sources": [
+        "monza-iron-crown"
+      ],
+      "relics": [
+        { "id": "iron-crown-monza", "place": "Monza, Italy" }
+      ]
+    },
+    {
+      "threads": [
+        "relics"
+      ],
       "year": 1578,
       "date": "1578-09-14",
       "dateVerified": true,
@@ -965,22 +984,6 @@
       ],
       "relics": [
         { "id": "shroud-turin", "place": "Turin, Italy" }
-      ]
-    },
-    {
-      "threads": [
-        "relics"
-      ],
-      "year": 1576,
-      "dateVerified": true,
-      "place": "Monza, Italy",
-      "title": "Borromeo establishes the cult of the Holy Nail at Monza",
-      "text": "Archbishop Carlo Borromeo establishes the cult of the Sacred Nail \"to make official the recognition of the diadem as a relic\", per the Monza cathedral museum — an act of cult about the Iron Crown's inner band. The same museum reports recent studies dating the crown to between the 4th–5th and the 9th centuries.",
-      "sources": [
-        "monza-iron-crown"
-      ],
-      "relics": [
-        { "id": "iron-crown-monza", "place": "Monza, Italy" }
       ]
     },
     {
@@ -1009,7 +1012,7 @@
       "dateVerified": true,
       "place": "Paris, France",
       "title": "The Crown of Thorns is assigned to Notre-Dame",
-      "text": "After the Revolution moved it to Saint-Denis and the national library, the Crown is handed to the Archbishop of Paris and placed in the treasury of Notre-Dame, per the Diocese of Paris.",
+      "text": "After the Revolution moved it to Saint-Denis and the national library, the Crown is handed to the Archbishop of Paris in 1804; on 10 August 1806 the archbishop assigns it to the treasury of Notre-Dame, per the Diocese of Paris.",
       "sources": [
         "dioceseparis-couronne"
       ],
@@ -1836,7 +1839,7 @@
         "where": "The Chapel of the Holy Robe, Trier Cathedral (St. Peter), Trier, Germany",
         "object": "An old woollen core, now partly crumbling felt, held in a 16th-century carrier garment of silk layers, per the diocese; it lies flat in an 1891 wooden shrine under a climate-controlled glass case.",
         "visibility": "Not visible: it is kept locked, the cathedral writes, and is shown only at rare pilgrimages (the last from 13 April to 13 May 2012). The chapel opens during the yearly Heilig-Rock-Tage, when the robe itself still cannot be seen.",
-        "attested": "The diocese's pages disagree: a first written mention in the 11th century, or the enclosure in the high altar on 1 May 1196.",
+        "attested": "Securely attested from 1 May 1196, when it was enclosed in the high altar; the diocese's pages also report a first written mention in the 11th century, without naming the text.",
         "dating": "None: the core is \"not precisely datable\", per the diocese; no radiocarbon test was located.",
         "church": "The cathedral: \"The question of the Holy Robe's authenticity cannot be answered with certainty.\"",
         "sources": [
@@ -1864,7 +1867,7 @@
         "site": "Basilica of Saint-Denys, Argenteuil, France",
         "where": "The chapel and altar-reliquary of the Holy Tunic, Basilica of Saint-Denys, Argenteuil, France",
         "object": "Pieces of a tunic of sheep's wool dyed with a plant of the madder family, sewn onto a modern wool support and kept in a small reliquary within the altar, per the parish.",
-        "visibility": "The reliquary can be venerated every day, per the parish; the tunic itself is shown only at solemn expositions, the last from 18 April to 11 May 2025.",
+        "visibility": "The reliquary can be venerated every day, per the parish; the tunic itself is rarely shown. Its last solemn exposition ran from 18 April to 11 May 2025. On 25 September 2026 it was brought to the Stade de France and venerated during Leo XIV's vigil with young people, per Vatican News — an act of cult.",
         "attested": "A charter of 1156 recording an exposition before Louis VII, per the parish; its arrival under Charlemagne is the shrine's tradition.",
         "dating": "Radiocarbon: \"between the years 530 and 650\" (CEA Saclay, 2004), per the parish, which reports the researchers' warning about contamination; a 2005 test giving 670–880 is contested.",
         "church": "None declaring it authentic located; the expositions under the Bishop of Pontoise are acts of cult. The parish itself argues for authenticity.",
@@ -1872,7 +1875,8 @@
           "saintetunique-la-tunique",
           "saintetunique-faq",
           "saintetunique-home",
-          "wp-argenteuil"
+          "wp-argenteuil",
+          "vaticannews-vigil-2026"
         ],
         "image": {
           "file": "tunic-argenteuil.jpg",
@@ -1978,7 +1982,7 @@
         "object": "A small gold diadem, 48 cm round, of six plates set with gems and enamels, around an inner ring venerated as made from a Nail of the Cross. The museum now writes that this ring \"is made of silver\", adding that it has not been ruled out that it could still be the Nail.",
         "visibility": "Seen only on guided 30-minute visits, booked in advance, from Tuesday to Sunday, per the cathedral museum.",
         "attested": "The tradition of a Nail in Helena's diadem goes back to Ambrose (395); the crown's own history at Monza is documented from the 14th century, when Innocent VI confirmed the cathedral's right to host coronations (1354), per the museum.",
-        "dating": "Recent studies suggest interventions between the 4th–5th and the 9th centuries, per the museum; the studies are not named.",
+        "dating": "Recent studies suggest interventions between the 4th–5th and the 9th centuries, per the museum, which does not name the studies.",
         "church": "Carlo Borromeo \"established the cult of the Sacred Nail\" in 1576, per the museum — an act of cult; no finding of authenticity located.",
         "sources": [
           "monza-iron-crown",
@@ -2005,7 +2009,7 @@
         "site": "Notre-Dame de Paris, Paris, France",
         "where": "The axial chapel behind the choir, in Sylvain Dubuisson's reliquary — Notre-Dame de Paris, Paris, France",
         "object": "A ring of bundled rushes, 21 cm across, held with gold thread; its thorns were dispersed over the centuries. It is kept in a 19th-century crystal-and-gold tube, which since December 2024 rests in a new reliquary.",
-        "visibility": "Shown every Friday from 15:00 to 18:30, venerated in the nave on the first Friday of the month and all day on Good Friday, per the Diocese of Paris.",
+        "visibility": "Regularly presented for veneration, in particular on the Fridays of Lent, per the Diocese of Paris, which reports it was presented all day on Good Friday, 3 April 2026. The cathedral's current hours could not be checked.",
         "attested": "A crown was shown on Mount Sion in the 6th century, per two pilgrims' accounts; this object came to Paris with Louis IX on 19 August 1239.",
         "dating": "None located.",
         "church": "None declaring it authentic located; its expositions and venerations are acts of cult.",
@@ -2033,9 +2037,9 @@
         "where": "The Secular Treasury, Imperial Treasury (Kunsthistorisches Museum), Hofburg, Vienna, Austria",
         "object": "A Carolingian winged lance of iron and steel, 50.7 cm long, with an iron pin set into the blade and silver and gold sleeves added in the 11th and 14th centuries, the latter inscribed \"LANCEA ET CLAVVS DOMINI\", per the museum.",
         "visibility": "On permanent display; the Treasury is open every day except Tuesday.",
-        "attested": "The museum dates the silver sleeve to the second half of the 11th century; an earlier first attestation was not established in the sources reached.",
+        "attested": "The museum writes that the lance was kept in the cross-beam of the Imperial Cross from the early 11th century, and dates its silver sleeve to the second half of that century; an earlier first attestation was not established in the sources reached.",
         "dating": "The blade is 8th-century, per the museum and a University of Vienna study (2003–2004); a 2003 television investigation said the 7th century at the earliest.",
-        "church": "None declaring it authentic. The museum calls its identification with a Nail, and then with Longinus's lance, \"pious wishful thinking\"; Charles IV obtained a papal feast of the Lance and Nail — an act of cult.",
+        "church": "None declaring it authentic. The museum attributes the identification of its central pin with a Nail to \"pious wishful thinking\"; it reports separately, without that judgment, that in the course of the 13th century the lance came to be taken for that of Longinus. Charles IV obtained a papal feast of the Lance and Nail — an act of cult.",
         "sources": [
           "khm-heilige-lanze",
           "vias-lanze",
@@ -2192,12 +2196,13 @@
         "name": "Holy Chalice of Valencia",
         "site": "Valencia Cathedral, Valencia, Spain",
         "where": "The Chapel of the Holy Chalice (the old chapter house), Valencia Cathedral, Valencia, Spain",
-        "object": "An agate cup that the cathedral dates to the 2nd–1st century BC, on medieval gold handles and a gold foot set with pearls and gems; 17 cm high.",
+        "object": "An agate cup that the cathedral dates to the 2nd–1st century BC on one page and to the 1st on another, on medieval gold handles and a gold foot set with pearls and gems; 17 cm high.",
         "visibility": "Seen on the cathedral's cultural visit, and at the Thursday Mass of the Holy Chalice, per the cathedral.",
         "attested": "In 1399 it was delivered by the monastery of San Juan de la Peña to King Martin I; it has been in Valencia Cathedral since 18 March 1437, per the cathedral.",
         "dating": "No laboratory dating located; the cathedral's date is by type.",
         "church": "None declaring it the cup of the Last Supper located; papal Masses (1982, 2006) and a perpetual jubilee granted in 2015 are acts of cult. The cathedral argues for the tradition.",
         "sources": [
+          "valencia-caliz",
           "valencia-caliz-about",
           "valencia-caliz-chronology",
           "valencia-caliz-chapel",
@@ -2835,6 +2840,14 @@
       "publisher": "Paroisse d'Argenteuil — Diocèse de Pontoise",
       "publisherNote": "The custodian parish's site, including the 2025 exposition.",
       "type": "official"
+    },
+    {
+      "id": "vaticannews-vigil-2026",
+      "title": "Pope to young people: ‘The light of the Spirit enlightens and comforts'",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-09/pope-young-people-vigil-stade-de-france.html",
+      "publisher": "Vatican News",
+      "publisherNote": "The Holy See's news portal on the prayer vigil at the Stade de France, including the veneration of the Argenteuil tunic.",
+      "type": "news"
     },
     {
       "id": "wp-argenteuil",
