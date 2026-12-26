@@ -1,7 +1,7 @@
 {
   "_meta": {
     "targetLang": "es",
-    "coverage": "628/628",
+    "coverage": "643/643",
     "generatedBy": "hand-authored by the assistant (Claude) during the 2026-09-25 bootstrap — NOT produced by scripts/translate.js",
     "note": "Exact-key dictionary over data/chronology.json. English is authoritative; re-author these entries whenever the English prose changes (add the new key, delete the stale one). Proper names, reference titles, URLs, dates and ids are never translated.",
     "humanReviewed": false
@@ -634,6 +634,21 @@
     "Valencia Cathedral, Spain: an agate cup the cathedral dates to the 1st century BC on one page and the 2nd–1st on another, with medieval mounts, venerated by tradition as the cup of the Last Supper. Since 2015 the Apostolic Penitentiary has made it a perpetual jubilee site — an act of cult. Genoa's Sacro Catino, once called the Grail, was shown in 1806 to be glass.": "Catedral de Valencia, España: una copa de ágata que la catedral data en el siglo I a. C. en una página y en los siglos II–I a. C. en otra, con monturas medievales, venerada por tradición como la copa de la Última Cena. Desde 2015 la Penitenciaría Apostólica la ha convertido en lugar de jubileo perpetuo — un acto de culto. El Sacro Catino de Génova, llamado en otro tiempo el Grial, resultó ser de vidrio en 1806.",
     "An agate cup that the cathedral dates to the 2nd–1st century BC on one page and to the 1st on another, on medieval gold handles and a gold foot set with pearls and gems; 17 cm high.": "Una copa de ágata que la catedral data en los siglos II–I a. C. en una página y en el siglo I a. C. en otra, sobre asas de oro medievales y un pie de oro engastado con perlas y gemas; 17 cm de altura.",
     "Recent studies suggest interventions between the 4th–5th and the 9th centuries, per the museum, which does not name the studies.": "Estudios recientes sugieren intervenciones entre los siglos IV–V y el IX, según el museo, que no nombra los estudios.",
-    "The Holy See's news portal on the prayer vigil at the Stade de France, including the veneration of the Argenteuil tunic.": "El portal de noticias de la Santa Sede sobre la vigilia de oración en el Stade de France, incluida la veneración de la túnica de Argenteuil."
+    "The Holy See's news portal on the prayer vigil at the Stade de France, including the veneration of the Argenteuil tunic.": "El portal de noticias de la Santa Sede sobre la vigilia de oración en el Stade de France, incluida la veneración de la túnica de Argenteuil.",
+    "reigned 37–4 BCE": "reinó 37–4 a. C.",
+    "prefect 26–36": "prefecto 26–36",
+    "high priest c. 18–36": "sumo sacerdote c. 18–36",
+    "preaching from c. 27–29": "predica desde c. 27–29",
+    "conversion c. 34–35": "conversión c. 34–35",
+    "37 – c. 101": "37 – c. 101",
+    "emperor 306–337": "emperador 306–337",
+    "c. 260 – before 341": "c. 260 – antes de 341",
+    "d. before 544": "m. antes de 544",
+    "c. 250 – c. 330": "c. 250 – c. 330",
+    "emperor 610–641": "emperador 610–641",
+    "d. 1356": "m. 1356",
+    "memorandum c. 1389": "memorando c. 1389",
+    "d. 1099 (to verify)": "m. 1099 (por verificar)",
+    "treatise of 1543": "tratado de 1543"
   }
 }

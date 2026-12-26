@@ -169,6 +169,7 @@
   ],
   "events": [
     {
+      "id": "birth-of-jesus-as-matthew-dates-it",
       "threads": [
         "life"
       ],
@@ -189,6 +190,7 @@
       ]
     },
     {
+      "id": "death-of-herod-the-great",
       "threads": [
         "life"
       ],
@@ -205,6 +207,7 @@
       ]
     },
     {
+      "id": "lukes-census-when-quirinius-was-governor",
       "threads": [
         "life"
       ],
@@ -220,6 +223,7 @@
       ]
     },
     {
+      "id": "tiberius-succeeds-augustus",
       "threads": [
         "life"
       ],
@@ -235,6 +239,7 @@
       ]
     },
     {
+      "id": "caiaphas-becomes-high-priest",
       "threads": [
         "life"
       ],
@@ -250,6 +255,7 @@
       ]
     },
     {
+      "id": "pontius-pilate-becomes-prefect-of-judea",
       "threads": [
         "life"
       ],
@@ -265,6 +271,7 @@
       ]
     },
     {
+      "id": "fifteenth-year-of-tiberius",
       "threads": [
         "life"
       ],
@@ -285,6 +292,7 @@
       ]
     },
     {
+      "id": "baptism-of-jesus-and-the-start-of-his-ministry",
       "threads": [
         "life"
       ],
@@ -301,6 +309,7 @@
       ]
     },
     {
+      "id": "crucifixion-of-jesus-under-pontius-pilate",
       "threads": [
         "life"
       ],
@@ -325,6 +334,7 @@
       ]
     },
     {
+      "id": "empty-tomb-and-the-resurrection-as-proclaimed",
       "threads": [
         "life"
       ],
@@ -340,6 +350,7 @@
       ]
     },
     {
+      "id": "ascension-as-narrated",
       "threads": [
         "life"
       ],
@@ -354,6 +365,7 @@
       ]
     },
     {
+      "id": "conversion-of-paul",
       "threads": [
         "life"
       ],
@@ -369,6 +381,7 @@
       ]
     },
     {
+      "id": "pilate-is-recalled-caiaphas-is-removed",
       "threads": [
         "life"
       ],
@@ -385,6 +398,7 @@
       ]
     },
     {
+      "id": "suetonius-claudius-expels-jews",
       "threads": [
         "witnesses"
       ],
@@ -399,6 +413,7 @@
       ]
     },
     {
+      "id": "josephus-james-the-brother-of-jesus-who",
       "threads": [
         "witnesses"
       ],
@@ -413,6 +428,7 @@
       ]
     },
     {
+      "id": "tacitus-nero-blames-the-christians-for-the-fire",
       "threads": [
         "witnesses"
       ],
@@ -427,6 +443,7 @@
       ]
     },
     {
+      "id": "josephuss-antiquities-and-the-testimonium",
       "threads": [
         "witnesses"
       ],
@@ -442,6 +459,7 @@
       ]
     },
     {
+      "id": "pliny-the-younger-writes-to-trajan-about",
       "threads": [
         "witnesses"
       ],
@@ -456,6 +474,7 @@
       ]
     },
     {
+      "id": "temple-is-built-over-the-site-later-venerated",
       "threads": [
         "witnesses"
       ],
@@ -471,6 +490,7 @@
       ]
     },
     {
+      "id": "constantine-clears-the-site-and-the-tomb",
       "threads": [
         "witnesses"
       ],
@@ -486,6 +506,7 @@
       ]
     },
     {
+      "id": "helena-founds-churches-at-bethlehem",
       "threads": [
         "witnesses"
       ],
@@ -502,6 +523,7 @@
       ]
     },
     {
+      "id": "church-of-the-holy-sepulchre-is-dedicated",
       "threads": [
         "witnesses"
       ],
@@ -522,6 +544,7 @@
       ]
     },
     {
+      "id": "church-of-the-nativity-is-consecrated",
       "threads": [
         "witnesses"
       ],
@@ -536,6 +559,7 @@
       ]
     },
     {
+      "id": "dionysius-exiguus-numbers-the-years",
       "threads": [
         "witnesses"
       ],
@@ -556,6 +580,7 @@
       ]
     },
     {
+      "id": "pilate-inscription-is-found-at-caesarea",
       "threads": [
         "witnesses"
       ],
@@ -570,6 +595,7 @@
       ]
     },
     {
+      "id": "caiaphas-ossuary-is-found",
       "threads": [
         "witnesses"
       ],
@@ -584,6 +610,7 @@
       ]
     },
     {
+      "id": "church-of-the-nativity-becomes-world-heritage",
       "threads": [
         "witnesses"
       ],
@@ -597,6 +624,7 @@
       ]
     },
     {
+      "id": "cyril-of-jerusalem",
       "threads": [
         "relics"
       ],
@@ -612,6 +640,7 @@
       ]
     },
     {
+      "id": "egeria-sees-the-wood-and-the-title-venerated",
       "threads": [
         "relics"
       ],
@@ -626,6 +655,7 @@
       ]
     },
     {
+      "id": "ambrose-credits-helena-with-finding-the-cross",
       "threads": [
         "relics"
       ],
@@ -642,6 +672,7 @@
       ]
     },
     {
+      "id": "persians-take-the-relic-of-the-cross",
       "threads": [
         "relics"
       ],
@@ -662,6 +693,7 @@
       ]
     },
     {
+      "id": "heraclius-restores-the-cross-to-jerusalem",
       "threads": [
         "relics"
       ],
@@ -681,6 +713,7 @@
       ]
     },
     {
+      "id": "arca-santa-of-oviedo-is-opened",
       "threads": [
         "relics"
       ],
@@ -699,6 +732,7 @@
       ]
     },
     {
+      "id": "lance-is-found-at-antioch",
       "threads": [
         "relics"
       ],
@@ -714,6 +748,7 @@
       ]
     },
     {
+      "id": "sacro-catino-reaches-genoa",
       "threads": [
         "relics"
       ],
@@ -730,6 +765,7 @@
       ]
     },
     {
+      "id": "argenteuil-tunic-is-first-attested",
       "threads": [
         "relics"
       ],
@@ -746,6 +782,7 @@
       ]
     },
     {
+      "id": "crusaders-relic-of-the-cross-is-lost-at-hattin",
       "threads": [
         "relics"
       ],
@@ -760,6 +797,7 @@
       ]
     },
     {
+      "id": "holy-tunic-of-trier-is-first-securely-attested",
       "threads": [
         "relics"
       ],
@@ -778,6 +816,7 @@
       ]
     },
     {
+      "id": "louis-ix-brings-the-crown-of-thorns-to-paris",
       "threads": [
         "relics"
       ],
@@ -795,6 +834,7 @@
       ]
     },
     {
+      "id": "sainte-chapelle-is-consecrated-to-house",
       "threads": [
         "relics"
       ],
@@ -814,6 +854,7 @@
       ]
     },
     {
+      "id": "holy-blood-procession-is-first-mentioned",
       "threads": [
         "relics"
       ],
@@ -830,6 +871,7 @@
       ]
     },
     {
+      "id": "shroud-appears-at-lirey",
       "threads": [
         "relics"
       ],
@@ -852,6 +894,7 @@
       ]
     },
     {
+      "id": "bishop-pierre-darcis",
       "threads": [
         "relics"
       ],
@@ -870,6 +913,7 @@
       ]
     },
     {
+      "id": "clement-vii-rules-on-the-lirey-expositions",
       "threads": [
         "relics"
       ],
@@ -889,6 +933,7 @@
       ]
     },
     {
+      "id": "titulus-crucis-is-found-at-santa-croce",
       "threads": [
         "relics"
       ],
@@ -907,6 +952,7 @@
       ]
     },
     {
+      "id": "sultan-bayezid-ii-sends-a-lance-to-innocent-viii",
       "threads": [
         "relics"
       ],
@@ -924,6 +970,7 @@
       ]
     },
     {
+      "id": "shroud-is-damaged-by-fire-at-chambery",
       "threads": [
         "relics"
       ],
@@ -941,6 +988,7 @@
       ]
     },
     {
+      "id": "calvins-treatise-on-relics",
       "threads": [
         "relics"
       ],
@@ -954,6 +1002,7 @@
       ]
     },
     {
+      "id": "borromeo-establishes-the-cult-of-the-holy-nail",
       "threads": [
         "relics"
       ],
@@ -970,6 +1019,7 @@
       ]
     },
     {
+      "id": "shroud-is-moved-to-turin",
       "threads": [
         "relics"
       ],
@@ -987,6 +1037,7 @@
       ]
     },
     {
+      "id": "sixtus-v-moves-the-scala-sancta",
       "threads": [
         "relics"
       ],
@@ -1004,6 +1055,7 @@
       ]
     },
     {
+      "id": "crown-of-thorns-is-assigned-to-notre-dame",
       "threads": [
         "relics"
       ],
@@ -1021,6 +1073,7 @@
       ]
     },
     {
+      "id": "pius-ix-entrusts-the-scala-sancta",
       "threads": [
         "relics"
       ],
@@ -1038,6 +1091,7 @@
       ]
     },
     {
+      "id": "rohault-de-fleury-measures-the-relics",
       "threads": [
         "relics"
       ],
@@ -1052,6 +1106,7 @@
       ]
     },
     {
+      "id": "secondo-pia-photographs-the-shroud",
       "threads": [
         "relics"
       ],
@@ -1070,6 +1125,7 @@
       ]
     },
     {
+      "id": "sturp-examines-the-shroud",
       "threads": [
         "relics"
       ],
@@ -1088,6 +1144,7 @@
       ]
     },
     {
+      "id": "shroud-passes-to-the-holy-see",
       "threads": [
         "relics"
       ],
@@ -1106,6 +1163,7 @@
       ]
     },
     {
+      "id": "radiocarbon-dating-places-the-shrouds-linen",
       "threads": [
         "relics"
       ],
@@ -1122,6 +1180,7 @@
       ]
     },
     {
+      "id": "fire-in-turin-cathedral",
       "threads": [
         "relics"
       ],
@@ -1139,6 +1198,7 @@
       ]
     },
     {
+      "id": "john-paul-ii",
       "threads": [
         "relics"
       ],
@@ -1156,6 +1216,7 @@
       ]
     },
     {
+      "id": "radiocarbon-dating-places-the-titulus-in-980",
       "threads": [
         "relics"
       ],
@@ -1172,6 +1233,7 @@
       ]
     },
     {
+      "id": "argenteuil-tunic-is-radiocarbon-dated-to-530-650",
       "threads": [
         "relics"
       ],
@@ -1189,6 +1251,7 @@
       ]
     },
     {
+      "id": "viennas-holy-lance-is-dated-to-the-8th-century",
       "threads": [
         "relics"
       ],
@@ -1207,6 +1270,7 @@
       ]
     },
     {
+      "id": "benedict-xvi-visits-the-volto-santo",
       "threads": [
         "relics"
       ],
@@ -1225,6 +1289,7 @@
       ]
     },
     {
+      "id": "benedict-xvi-calls-the-shroud-the-icon-of-holy",
       "threads": [
         "relics"
       ],
@@ -1242,6 +1307,7 @@
       ]
     },
     {
+      "id": "holy-tunic-is-shown-at-trier",
       "threads": [
         "relics"
       ],
@@ -1260,6 +1326,7 @@
       ]
     },
     {
+      "id": "marble-of-the-scala-sancta-is-uncovered",
       "threads": [
         "relics"
       ],
@@ -1277,6 +1344,7 @@
       ]
     },
     {
+      "id": "crown-of-thorns-is-rescued-from-the-notre-dame",
       "threads": [
         "relics"
       ],
@@ -1295,6 +1363,7 @@
       ]
     },
     {
+      "id": "fragment-of-the-holy-crib-is-sent-to-bethlehem",
       "threads": [
         "relics"
       ],
@@ -1313,6 +1382,7 @@
       ]
     },
     {
+      "id": "crown-of-thorns-returns-to-notre-dame",
       "threads": [
         "relics"
       ],
@@ -1331,6 +1401,7 @@
       ]
     },
     {
+      "id": "custodian-declines-to-rule-on-new-shroud",
       "threads": [
         "relics"
       ],
@@ -1348,6 +1419,7 @@
       ]
     },
     {
+      "id": "st-peters-exposes-the-veronica",
       "threads": [
         "relics"
       ],
@@ -1366,6 +1438,7 @@
       ]
     },
     {
+      "id": "santa-croces-relic-chapel-closes-for-urgent",
       "threads": [
         "relics"
       ],
@@ -1386,6 +1459,7 @@
   ],
   "figures": [
     {
+      "id": "herod-the-great",
       "name": "Herod the Great",
       "role": "Roman client king of Judea, \"from 37 to 4 B.C.\" per the bishops' Bible notes; Matthew's birth narrative is set in his reign",
       "dates": "reigned 37–4 BCE",
@@ -1397,6 +1471,7 @@
       ]
     },
     {
+      "id": "pontius-pilate",
       "name": "Pontius Pilate",
       "role": "Roman prefect of Judea who sentenced Jesus, per the Gospels, Tacitus and Josephus; the Caesarea inscription gives his title as prefect",
       "dates": "prefect 26–36",
@@ -1408,6 +1483,7 @@
       ]
     },
     {
+      "id": "joseph-caiaphas",
       "name": "Joseph Caiaphas",
       "role": "High priest at the time of Jesus's trial, per the Gospels",
       "dates": "high priest c. 18–36",
@@ -1419,6 +1495,7 @@
       ]
     },
     {
+      "id": "john-the-baptist",
       "name": "John the Baptist",
       "role": "Preacher of repentance who baptized Jesus, per the Gospels; Josephus records his imprisonment and execution by Herod Antipas",
       "dates": "preaching from c. 27–29",
@@ -1429,6 +1506,7 @@
       ]
     },
     {
+      "id": "paul-of-tarsus",
       "name": "Paul of Tarsus",
       "role": "Apostle; in 1 Corinthians 15 he hands on a formula of the Resurrection that he says he himself received",
       "dates": "conversion c. 34–35",
@@ -1440,6 +1518,7 @@
       ]
     },
     {
+      "id": "flavius-josephus",
       "name": "Flavius Josephus",
       "role": "Jewish historian; his Antiquities mention James \"the brother of Jesus\" and contain the disputed Testimonium",
       "dates": "37 – c. 101",
@@ -1450,6 +1529,7 @@
       ]
     },
     {
+      "id": "constantine-i",
       "name": "Constantine I",
       "role": "Roman emperor who ordered the church at the tomb in Jerusalem, per Eusebius",
       "dates": "emperor 306–337",
@@ -1460,6 +1540,7 @@
       ]
     },
     {
+      "id": "eusebius-of-caesarea",
       "name": "Eusebius of Caesarea",
       "role": "Bishop and historian; his Life of Constantine is the near-contemporary — and panegyrical — account of the Jerusalem and Bethlehem churches",
       "dates": "c. 260 – before 341",
@@ -1470,6 +1551,7 @@
       ]
     },
     {
+      "id": "dionysius-exiguus",
       "name": "Dionysius Exiguus",
       "role": "Monk in Rome whose Easter table introduced the reckoning of years from the Incarnation",
       "dates": "d. before 544",
@@ -1479,6 +1561,7 @@
       ]
     },
     {
+      "id": "helena",
       "name": "Helena",
       "role": "Mother of Constantine; journeyed to Palestine after 324 and dedicated churches at Bethlehem and on the Mount of Olives, per Eusebius. The finding of the Cross is first credited to her by Ambrose in 395; Eusebius does not connect her with it",
       "dates": "c. 250 – c. 330",
@@ -1491,6 +1574,7 @@
       ]
     },
     {
+      "id": "louis-ix",
       "name": "Louis IX",
       "role": "King of France; acquired the Crown of Thorns in 1239 and built the Sainte-Chapelle to house it",
       "dates": "1214–1270",
@@ -1500,6 +1584,7 @@
       ]
     },
     {
+      "id": "heraclius",
       "name": "Heraclius",
       "role": "Byzantine emperor; returned the relic of the Cross to Jerusalem in 629 or 630",
       "dates": "emperor 610–641",
@@ -1510,6 +1595,7 @@
       ]
     },
     {
+      "id": "geoffroi-de-charny",
       "name": "Geoffroi de Charny",
       "role": "Knight and lord of Lirey, in whose collegiate church the cloth now in Turin was first shown",
       "dates": "d. 1356",
@@ -1519,6 +1605,7 @@
       ]
     },
     {
+      "id": "pierre-darcis",
       "name": "Pierre d'Arcis",
       "role": "Bishop of Troyes; his memorandum of c. 1389 reports an earlier finding that the Lirey cloth was painted",
       "dates": "memorandum c. 1389",
@@ -1529,6 +1616,7 @@
       ]
     },
     {
+      "id": "secondo-pia",
       "name": "Secondo Pia",
       "role": "Lawyer and photographer; took the first photograph of the Shroud in 1898",
       "dates": "1855–1941",
@@ -1538,6 +1626,7 @@
       ]
     },
     {
+      "id": "peter-bartholomew",
       "name": "Peter Bartholomew",
       "role": "Provençal pilgrim of the First Crusade who led the Antioch lance \"discovery\" of 1098",
       "dates": "d. 1099 (to verify)",
@@ -1548,6 +1637,7 @@
       ]
     },
     {
+      "id": "jean-calvin",
       "name": "Jean Calvin",
       "role": "Reformer; his Treatise on Relics (1543) is the classic Protestant critique of the Passion relics",
       "dates": "treatise of 1543",
@@ -2304,6 +2394,7 @@
   "placesMap": {
     "note": "Every recorded event that names a place is placed here — the places of the life as the Gospels and scholars locate them, and the churches, museums and treasuries where the relics were first recorded, moved and kept. An event that names two places is drawn at both. The year control is an aid, not a claim: several dates here are ranges or disputed, and a slider cannot show a disagreement, so read the dashed markers and the chronology entries for what is settled."
   },
+  "sourcing": {},
   "references": [
     {
       "id": "usccb-luke-2",
