@@ -6,7 +6,7 @@
     },
     "renderPage": {
       "reason": "passes the events and meta.lastUpdated's year to renderCatalogue for the relic history strips (cristo#14)",
-      "base": "fde8750944c2"
+      "base": "9e45df78666d"
     }
   }
 }

@@ -296,9 +296,25 @@ AND has no snapshot** is marked `priorityArchive` — top of the queue for
 
 ## Data quality & sourcing rules
 
-<Adapt the subject-specific rules here: the project's disambiguations, its
-contested terrain, its primary sources. Keep the five core rules from the
-sourcing-rules skill verbatim in spirit.>
+The five rules of the `sourcing-rules` skill apply. On top of them, for this subject
+(the background is in `context.md`):
+
+1. **Two registers, kept apart.** What historians reconstruct and what the Church
+   professes are both recorded. Write "the Gospels narrate", "Christians profess",
+   and name the historian. Neither register settles the other.
+2. **An act of cult is not a verdict.** An exposition, feast, indulgence, basilica
+   title or papal visit is recorded as what it is, never as a ruling that an object
+   is authentic. The reverse error, reading a sceptical act as a condemnation, is
+   equally wrong.
+3. **Trace every "the Vatican declared it authentic" to a document.** None has been
+   located for any object here.
+4. **A laboratory date is its laboratory's.** Give authors, journal and range, and
+   the published critiques as critiques. It dates the sample, not the tradition.
+5. **Disputed dates use `dateClaims`,** each with who proposes it: the birth, the
+   crucifixion (30 or 33), 14 or 15 Nisan. BCE years are negative, there is no
+   year 0, and ancient days are Julian and go in `dateNote`.
+6. **Look-alike objects stay separate** (`disambiguation`): Shroud / Sudarium;
+   Veronica / Manoppello / Mandylion; Titulus / True Cross; the several Holy Lances.
 
 **If this project derives a searchable corpus** from PDFs, captions or scans,
 it ships a test beside the corpus asserting its SHAPE — nothing ending
