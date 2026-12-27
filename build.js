@@ -187,7 +187,7 @@ const UI = {
     relicHistory: 'Where the record places it', relicToday: 'today',
     relicHistoryNote: 'A dot is a dated event that places the object; a solid line joins two in the same place; a hatched stretch means it moved, and the date of the move is not in this record. The last dot is where it is kept today.',
     // Added when the copy is of the address the cited one redirects to.
-    archivedVia: 'copy of the address the link redirects to',
+    archivedVia: 'copy kept under another address of the page',
     // Default headings of the figures whose data may name their own (core#171).
     lineageHeading: 'Episcopal genealogy', lineageNav: 'Genealogy',
     lineageDirect: 'Direct consecration/initiation', lineageIndirect: 'Indirect reference/association',
@@ -302,7 +302,7 @@ const UI = {
     // Relic history strips (cristo#14).
     relicHistory: 'Dónde lo sitúa el registro', relicToday: 'hoy',
     relicHistoryNote: 'Un punto es un acontecimiento fechado que sitúa el objeto; una línea continua une dos en el mismo lugar; un tramo rayado indica que cambió de lugar y que la fecha del traslado no consta en este registro. El último punto es donde se conserva hoy.',
-    archivedVia: 'copia de la dirección a la que redirige el enlace',
+    archivedVia: 'copia guardada en otra dirección de la página',
     lineageHeading: 'Genealogía episcopal', lineageNav: 'Genealogía',
     lineageDirect: 'Consagración o iniciación directa', lineageIndirect: 'Referencia o asociación indirecta',
     btHeading: 'Línea de tiempo de las divisiones', btNav: 'Divisiones', ncHeading: 'Números', ncNav: 'Números',
@@ -416,7 +416,7 @@ const UI = {
     // Relic history strips (cristo#14).
     relicHistory: 'Onde o registro o situa', relicToday: 'hoje',
     relicHistoryNote: 'Um ponto é um acontecimento datado que situa o objeto; uma linha contínua une dois no mesmo lugar; um trecho hachurado indica que mudou de lugar e que a data da mudança não consta deste registro. O último ponto é onde é conservado hoje.',
-    archivedVia: 'cópia do endereço para o qual o link redireciona',
+    archivedVia: 'cópia guardada em outro endereço da página',
     lineageHeading: 'Genealogia episcopal', lineageNav: 'Genealogia',
     lineageDirect: 'Consagração ou iniciação direta', lineageIndirect: 'Referência ou associação indireta',
     btHeading: 'Linha do tempo das divisões', btNav: 'Divisões', ncHeading: 'Números', ncNav: 'Números',
@@ -883,7 +883,9 @@ function parseDate(value) {
  */
 function parseDateRange(value) {
   const m = typeof value === 'string' && /^(\d{4}-\d{2}(?:-\d{2})?)(?:\/| ?– ?)([\d-]+)$/.exec(value);
-  if (!m || m[2].length > m[1].length) return null;
+  if (!m) return null;
+  // The end is whole fields only: "15/8" is not the 18th.
+  if (!(m[1].length === 7 ? /^(\d{4}-)?\d{2}$/ : /^((\d{4}-)?\d{2}-)?\d{2}$/).test(m[2])) return null;
   const end = m[1].slice(0, m[1].length - m[2].length) + m[2];
   const [a, b] = [parseDate(m[1]), parseDate(end)];
   return a && b && a.length === b.length && end > m[1] ? [a, b] : null;
@@ -2933,7 +2935,7 @@ ${rows}
 }
 
 /**
- * " (copy of the address the link redirects to)" when the stored snapshot was
+ * " (copy kept under another address of the page)" when the stored snapshot was
  * found under another address than the cited one, else ''. A final slash,
  * "www." or the scheme do not make another address.
  */
